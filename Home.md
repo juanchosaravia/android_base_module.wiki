@@ -6,7 +6,7 @@ To use the Drawer you must:
 
 2. Create in the resource files:
 
-2.1. Menu items:
+2. 1. Menu items:
 
 File: res/menu/drawer.xml
 
