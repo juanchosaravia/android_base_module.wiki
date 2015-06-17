@@ -1,9 +1,13 @@
 Welcome to the android_base_module wiki!
 
 To use the Drawer you must:
+
 1. Extend BaseDrawerActivity class.
+
 2. Create in the resource files:
+
 2.1. Menu items:
+
 File: res/menu/drawer.xml
 
 ```XML
@@ -21,7 +25,9 @@ File: res/menu/drawer.xml
     </group>
 </menu>
 ```
+
 2.2. Drawer Header:
+
 File: res/layout/drawer_header.xml
 
 ```XML
